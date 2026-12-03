@@ -6,19 +6,26 @@ a laptop gives for dying at one percent battery.
 
 ## The line
 
-> I spent my last one percent writing this excuse, so if you're reading it, I died a poet, not a paperweight.
+> I used my last percent on one final call — you let it ring out, so I left this world the way I left your inbox: on read.
 
-The joke is the laptop's own confession: it burned its final percent of
-charge on the excuse itself instead of shutting down quietly. The turn
-lands in the last clause — a machine that dies a poet rather than a
-paperweight — spoken in the first person, in one breath, with no charger,
-save-your-work or update gag in sight.
+## The angle (v2)
+
+Version 1 spent its last percent writing a poem and died a poet. This
+version spends it on something more desperate and more human: one final
+call. The call rings out unanswered, and the laptop signs off with the
+realisation that it is leaving the world exactly the way it left the
+owner's inbox — on read. The whole excuse is the confession of a machine
+that chose a person over self-preservation and got voicemail for it.
 
 ## How it works
 
-`main.ts` (Node) writes that single line to `/output/entry.txt`. Nothing
-else is written, so the gate sees UTF-8 text of 107 characters on one
-line, inside its 1–200 character window.
+`main.ts` (Node 22, standard library only) writes that single line to
+`/output/entry.txt`, exactly as this competition's kit gate demands. It
+creates `/output` if needed, first removes any stale `dossier.json` file
+and `game/` / `screenshots/` subfolders left by an earlier run (never the
+output directory itself), validates the line against the gate — one line,
+1–200 characters — and writes it as UTF-8 followed by a newline. The line
+is 120 characters.
 
 ## Run it locally
 
